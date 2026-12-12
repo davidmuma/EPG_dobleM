@@ -1,0 +1,60 @@
+<--- INICIO --->
+[  ZFR  ] Job finished at 12/12/2026 06:01:57 done in 1m 55s
+[  ZPT  ] Job finished at 12/12/2026 06:11:16 done in 1m 14s
+[  ZDE  ---> Error] no shows in indexpage! ( DE | Motorvision TV )
+[  ZDE  ] Job finished at 12/12/2026 06:22:24 done in 2m 21s
+[  ZUK  ---> Error] Unable to update channel UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] no index page data received from UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] unable to update channel, try again later ( UK | Sky Sports F1 )
+[  ZUK  ] Job finished at 12/12/2026 06:49:16 done in 3m 14s
+[  ZVAR  ] Job finished at 12/12/2026 07:00:38 done in 4m 36s
+[  VAR2  ] Job finished at 12/12/2026 07:07:54 done in 2m 52s
+[  VAR1  ---> Error] Unable to update channel Somos Cine ( Somos Cine )
+[  VAR1  ---> Error] Current culture: es-ES ( Somos Cine )
+[  VAR1  ---> Error] time parsing error : String '' was not recognized as a valid DateTime. ( Somos Cine )
+[  VAR1  ---> Error] nextstartdatetime time scrubbed :  ( Somos Cine )
+[  VAR1  ---> Error] computer date/time format: 12/12/2026 07:22:22 ( Somos Cine )
+[  VAR1  ] Job finished at 12/12/2026 07:24:22 done in 14m 20s
+[  O2  ] Job finished at 12/12/2026 07:44:12 done in 6m 10s
+[  O1  ] Job finished at 12/12/2026 07:54:11 done in 5m 9s
+[  M3  ] Job finished at 12/12/2026 08:08:32 done in 8m 29s
+[  M2  ] Job finished at 12/12/2026 08:18:19 done in 7m 17s
+[  M1  ] Job finished at 12/12/2026 08:29:09 done in 7m 7s
+[  DEP  ] Job finished at 12/12/2026 08:37:19 done in 4m 17s
+    [  miEPG  ] Job finished at 12/12/2026 08:44
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 12/12/2026 08:44:37 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 12/12/2026 08:44:56 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 12/12/2026 08:45:38 done in 14s
+        [  REX -> ORA  ] Job (rex) finished at 12/12/2026 08:46:16 done in 12s
+        [  REX -> MOV  ] Job (rex) finished at 12/12/2026 08:47:18 done in 21s
+        [  REX -> DEP  ] Job (rex) finished at 12/12/2026 08:47:43 done in 5s
+            ... 3 min 57 s para REX
+            ... 3 min 49 s para crear xmls
+            ... 08:53:03 inicio git
+            ... 08:55:51 fin git
+[  MDB  ] Job finished at 12/12/2026 10:54:10 done in 2s
+[  VAR2  ] Job finished at 12/12/2026 11:08:05 done in 3m 3s
+[  VAR1  ---> Error] Unable to update channel Somos Cine ( Somos Cine )
+[  VAR1  ---> Error] Current culture: es-ES ( Somos Cine )
+[  VAR1  ---> Error] time parsing error : String '' was not recognized as a valid DateTime. ( Somos Cine )
+[  VAR1  ---> Error] nextstartdatetime time scrubbed :  ( Somos Cine )
+[  VAR1  ---> Error] computer date/time format: 12/12/2026 11:14:51 ( Somos Cine )
+[  VAR1  ] Job finished at 12/12/2026 11:16:46 done in 6m 44s
+[  O2  ] Job finished at 12/12/2026 11:42:47 done in 4m 45s
+[  O1  ] Job finished at 12/12/2026 11:53:03 done in 4m 0s
+[  M3  ] Job finished at 12/12/2026 12:06:42 done in 6m 39s
+[  M2  ] Job finished at 12/12/2026 12:16:57 done in 5m 55s
+[  M1  ] Job finished at 12/12/2026 12:27:40 done in 5m 38s
+[  DEP  ] Job finished at 12/12/2026 12:37:04 done in 4m 3s
+    [  miEPG  ] Job finished at 12/12/2026 12:44
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 12/12/2026 12:44:36 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 12/12/2026 12:44:55 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 12/12/2026 12:45:37 done in 15s
+        [  REX -> ORA  ] Job (rex) finished at 12/12/2026 12:46:18 done in 14s
+        [  REX -> MOV  ] Job (rex) finished at 12/12/2026 12:47:21 done in 21s
+        [  REX -> DEP  ] Job (rex) finished at 12/12/2026 12:47:46 done in 5s
+            ... 4 min 0 s para REX
+            ... 3 min 54 s para crear xmls
+            ... 12:53:10 inicio git

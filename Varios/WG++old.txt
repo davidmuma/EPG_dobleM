@@ -1,0 +1,137 @@
+<--- INICIO --->
+[  ZFR  ] Job finished at 11/12/2026 06:01:36 done in 1m 34s
+[  ZPT  ] Job finished at 11/12/2026 06:11:17 done in 1m 14s
+[  ZDE  ---> Error] no shows in indexpage! ( DE | Motorvision TV )
+[  ZDE  ] Job finished at 11/12/2026 06:22:21 done in 2m 19s
+[  ZUK  ---> Error] Unable to update channel UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] no index page data received from UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] unable to update channel, try again later ( UK | Sky Sports F1 )
+[  ZUK  ] Job finished at 11/12/2026 06:50:20 done in 4m 18s
+[  ZVAR  ] Job finished at 11/12/2026 06:59:53 done in 3m 52s
+[  VAR2  ] Job finished at 11/12/2026 07:08:51 done in 3m 49s
+[  VAR1  ] Job finished at 11/12/2026 07:20:13 done in 10m 11s
+[  O2  ] Job finished at 11/12/2026 07:43:44 done in 5m 42s
+[  O1  ] Job finished at 11/12/2026 07:54:09 done in 5m 7s
+[  M3  ] Job finished at 11/12/2026 08:07:51 done in 7m 49s
+[  M2  ] Job finished at 11/12/2026 08:17:26 done in 6m 24s
+[  M1  ] Job finished at 11/12/2026 08:28:23 done in 6m 21s
+[  DEP  ] Job finished at 11/12/2026 08:36:55 done in 3m 53s
+    [  miEPG  ] Job finished at 11/12/2026 08:44
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 11/12/2026 08:44:37 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 11/12/2026 08:44:55 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 11/12/2026 08:45:36 done in 14s
+        [  REX -> ORA  ] Job (rex) finished at 11/12/2026 08:46:13 done in 12s
+        [  REX -> MOV  ] Job (rex) finished at 11/12/2026 08:47:15 done in 21s
+        [  REX -> DEP  ] Job (rex) finished at 11/12/2026 08:47:39 done in 5s
+            ... 3 min 53 s para REX
+            ... 3 min 40 s para crear xmls
+            ... 08:52:48 inicio git
+            ... 08:55:26 fin git
+[  MDB  ] Job finished at 11/12/2026 10:53:53 done in 2s
+[  VAR2  ] Job finished at 11/12/2026 11:08:20 done in 3m 18s
+[  VAR1  ] Job finished at 11/12/2026 11:18:22 done in 8m 19s
+[  O2  ] Job finished at 11/12/2026 11:43:06 done in 5m 4s
+[  O1  ] Job finished at 11/12/2026 11:52:55 done in 3m 53s
+[  M3  ] Job finished at 11/12/2026 12:06:21 done in 6m 18s
+[  M2  ] Job finished at 11/12/2026 12:16:40 done in 5m 38s
+[  M1  ] Job finished at 11/12/2026 12:27:40 done in 5m 38s
+[  DEP  ] Job finished at 11/12/2026 12:36:56 done in 3m 55s
+    [  miEPG  ] Job finished at 11/12/2026 12:44
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 11/12/2026 12:44:36 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 11/12/2026 12:44:54 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 11/12/2026 12:45:36 done in 14s
+        [  REX -> ORA  ] Job (rex) finished at 11/12/2026 12:46:13 done in 12s
+        [  REX -> MOV  ] Job (rex) finished at 11/12/2026 12:47:15 done in 22s
+        [  REX -> DEP  ] Job (rex) finished at 11/12/2026 12:47:39 done in 5s
+            ... 3 min 54 s para REX
+            ... 3 min 46 s para crear xmls
+            ... 12:52:52 inicio git
+            ... 12:55:37 fin git
+    [  TIVI  ]  Job finished at 11/12/2026 15:33
+    [  NBA  ] NBA TV · Job finished at 11/12/2026 15:40
+    [  CLI  ] Náutica TV · Job finished at 11/12/2026 15:40
+    [  CLI  ] Dhípica · Job finished at 11/12/2026 15:40
+    [  CLI  ] Fight Time · Job finished at 11/12/2026 15:40
+    [  ZAP  ] tlnovelas · Job finished at 11/12/2026 15:40
+    [  ZAP  ] DePelícula · Job finished at 11/12/2026 15:40
+    [  ZAP  ---> Error] DejateTV no existe o no tiene información (11/12/2026 15:41)
+    [  ZAP  ] PTV Granada · Job finished at 11/12/2026 15:41
+    [  ZAP  ] PTV Sevilla · Job finished at 11/12/2026 15:41
+    [  ZAP  ---> Error] PTV Almeria no existe o no tiene información (11/12/2026 15:41)
+    [  ZAP  ] PTV Córdoba · Job finished at 11/12/2026 15:41
+    [  ZAP  ] PTV Linares · Job finished at 11/12/2026 15:41
+    [  ZAP  ] PTV Málaga · Job finished at 11/12/2026 15:41
+    [  ZAP  ---> Error] PTV Baños de la Encina no existe o no tiene información (11/12/2026 15:41)
+    [  dazn  ] Unbeaten (DAZN) · Job finished at 11/12/2026 15:41
+    [  dazn  ] NFL Network (DAZN) · Job finished at 11/12/2026 15:41
+    [  dazn  ] Red Bull TV (DAZN) · Job finished at 11/12/2026 15:41
+    [  dazn  ] Primera Federación (DAZN) · Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+    [  DAZNCOM  ] Job finished at 11/12/2026 15:41
+[  M3  ] Job finished at 11/12/2026 16:06:39 done in 6m 36s
+[  M2  ] Job finished at 11/12/2026 16:17:42 done in 6m 41s
+[  M1  ] Job finished at 11/12/2026 16:27:48 done in 5m 46s
+[  DEP  ] Job finished at 11/12/2026 16:37:00 done in 3m 58s
+    [  miEPG  ] Job finished at 11/12/2026 16:44
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 11/12/2026 16:44:38 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 11/12/2026 16:44:57 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 11/12/2026 16:45:39 done in 15s
+        [  REX -> ORA  ] Job (rex) finished at 11/12/2026 16:46:19 done in 12s
+        [  REX -> MOV  ] Job (rex) finished at 11/12/2026 16:47:21 done in 21s
+        [  REX -> DEP  ] Job (rex) finished at 11/12/2026 16:47:45 done in 5s
+            ... 3 min 59 s para REX
+            ... 3 min 53 s para crear xmls
+            ... 16:53:05 inicio git
+            ... 16:55:51 fin git
+[  ZFR  ] Job finished at 11/12/2026 18:01:28 done in 1m 26s
+[  ZPT  ] Job finished at 11/12/2026 18:11:15 done in 1m 13s
+[  ZDE  ---> Error] no shows in indexpage! ( DE | Motorvision TV )
+[  ZDE  ] Job finished at 11/12/2026 18:21:18 done in 1m 17s
+[  ZUK  ---> Error] Unable to update channel UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] no index page data received from UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] unable to update channel, try again later ( UK | Sky Sports F1 )
+[  ZUK  ] Job finished at 11/12/2026 18:47:42 done in 1m 40s
+[  ZVAR  ---> Error] Unable to update channel Estilo y Vida (Rakuten TV) ( Estilo y Vida (Rakuten TV )
+[  ZVAR  ---> Error] no index page data received from Estilo y Vida (Rakuten TV) ( Estilo y Vida (Rakuten TV )
+[  ZVAR  ---> Error] unable to update channel, try again later ( Estilo y Vida (Rakuten TV )
+[  ZVAR  ---> Error] Unable to update channel Todo Crimen (Rakuten TV) ( Todo Crimen (Rakuten TV )
+[  ZVAR  ---> Error] no index page data received from Todo Crimen (Rakuten TV) ( Todo Crimen (Rakuten TV )
+[  ZVAR  ---> Error] unable to update channel, try again later ( Todo Crimen (Rakuten TV )
+[  ZVAR  ---> Error] Unable to update channel Fashion TV (Rakuten TV) ( Fashion TV (Rakuten TV )
+[  ZVAR  ---> Error] no index page data received from Fashion TV (Rakuten TV) ( Fashion TV (Rakuten TV )
+[  ZVAR  ---> Error] unable to update channel, try again later ( Fashion TV (Rakuten TV )
+[  ZVAR  ] Job finished at 11/12/2026 18:59:30 done in 3m 28s
+[  VAR2  ] Job finished at 11/12/2026 19:08:30 done in 3m 28s
+[  VAR1  ] Job finished at 11/12/2026 19:17:47 done in 7m 45s
+[  O2  ] Job finished at 11/12/2026 19:45:55 done in 7m 53s
+[  O1  ] Job finished at 11/12/2026 19:54:57 done in 5m 55s
+[  M3  ] Job finished at 11/12/2026 20:08:40 done in 8m 38s
+[  M2  ] Job finished at 11/12/2026 20:18:33 done in 7m 31s
+[  M1  ] Job finished at 11/12/2026 20:28:56 done in 6m 54s
+[  DEP  ] Job finished at 11/12/2026 20:38:07 done in 5m 5s
+    [  miEPG  ] Job finished at 11/12/2026 20:44
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 11/12/2026 20:44:37 done in 12s
+        [  REX -> MAN  ] Job (rex) finished at 11/12/2026 20:44:56 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 11/12/2026 20:45:39 done in 15s
+        [  REX -> ORA  ] Job (rex) finished at 11/12/2026 20:46:18 done in 13s
+        [  REX -> MOV  ] Job (rex) finished at 11/12/2026 20:47:22 done in 21s
+        [  REX -> DEP  ] Job (rex) finished at 11/12/2026 20:47:46 done in 5s
+            ... 4 min 1 s para REX
+            ... 3 min 54 s para crear xmls
+            ... 20:53:09 inicio git
+            ... 20:55:51 fin git
+<---  FIN  --->
