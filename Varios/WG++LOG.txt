@@ -1,0 +1,34 @@
+<--- INICIO --->
+[  ZFR  ] Job finished at 19/12/2026 06:01:42 done in 1m 39s
+[  ZPT  ] Job finished at 19/12/2026 06:11:17 done in 1m 15s
+[  ZDE  ---> Error] no shows in indexpage! ( DE | Motorvision TV )
+[  ZDE  ] Job finished at 19/12/2026 06:22:25 done in 2m 23s
+[  ZUK  ---> Error] Unable to update channel UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] no index page data received from UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] unable to update channel, try again later ( UK | Sky Sports F1 )
+[  ZUK  ] Job finished at 19/12/2026 06:49:41 done in 3m 39s
+[  ZVAR  ] Job finished at 19/12/2026 06:59:41 done in 3m 38s
+[  VAR2  ] Job finished at 19/12/2026 07:08:07 done in 3m 5s
+[  VAR1  ---> Error] Unable to update channel La Revuelta ( La Revuelta )
+[  VAR1  ---> Error] Current culture: es-ES ( La Revuelta )
+[  VAR1  ---> Error] time parsing error : String '' was not recognized as a valid DateTime. ( La Revuelta )
+[  VAR1  ---> Error] nextstartdatetime time scrubbed :  ( La Revuelta )
+[  VAR1  ---> Error] computer date/time format: 19/12/2026 07:19:43 ( La Revuelta )
+[  VAR1  ---> Error] no shows in indexpage! ( 70 años )
+[  VAR1  ] Job finished at 19/12/2026 07:21:27 done in 11m 25s
+[  O2  ] Job finished at 19/12/2026 07:43:48 done in 5m 45s
+[  O1  ] Job finished at 19/12/2026 07:54:01 done in 4m 59s
+[  M3  ---> ERROR] WebGrab fallo con codigo 143. Restaurando backup.
+[  M2  ] Job finished at 19/12/2026 08:19:51 done in 8m 49s
+[  M1  ---> ERROR] WebGrab fallo con codigo 143. Restaurando backup.
+[  DEP  ] Job finished at 19/12/2026 08:38:33 done in 5m 31s
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 19/12/2026 08:44:38 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 19/12/2026 08:44:57 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 19/12/2026 08:45:41 done in 16s
+        [  REX -> ORA  ] Job (rex) finished at 19/12/2026 08:46:18 done in 12s
+        [  REX -> MOV  ] Job (rex) finished at 19/12/2026 08:47:18 done in 21s
+        [  REX -> DEP  ] Job (rex) finished at 19/12/2026 08:47:42 done in 5s
+            ... 3 min 56 s para REX
+            ... 3 min 41 s para crear xmls
+            ... 08:52:57 inicio git
