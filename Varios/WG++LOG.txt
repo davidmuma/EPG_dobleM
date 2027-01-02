@@ -1,0 +1,97 @@
+<--- INICIO --->
+[  ZFR  ] Job finished at 02/01/2027 06:01:34 done in 1m 32s
+[  ZPT  ] Job finished at 02/01/2027 06:11:15 done in 1m 13s
+[  ZDE  ---> Error] no shows in indexpage! ( DE | Motorvision TV )
+[  ZDE  ] Job finished at 02/01/2027 06:22:13 done in 2m 11s
+[  ZUK  ---> Error] Unable to update channel UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] no index page data received from UK | Sky Sports F1 ( UK | Sky Sports F1 )
+[  ZUK  ---> Error] unable to update channel, try again later ( UK | Sky Sports F1 )
+[  ZUK  ] Job finished at 02/01/2027 06:48:33 done in 2m 31s
+[  ZVAR  ---> Error] no shows in indexpage! ( Rally TV (DAZN )
+[  ZVAR  ---> Error] no shows in indexpage! ( En Familia (Rakuten TV )
+[  ZVAR  ] Job finished at 02/01/2027 07:00:13 done in 4m 10s
+[  VAR2  ] Job finished at 02/01/2027 07:08:02 done in 3m 1s
+[  VAR1  ---> Error] no shows in indexpage! ( 70 años )
+[  VAR1  ] Job finished at 02/01/2027 07:20:22 done in 10m 21s
+[  O2  ] Job finished at 02/01/2027 07:42:45 done in 4m 43s
+[  O1  ] Job finished at 02/01/2027 07:53:19 done in 4m 17s
+[  M3  ] Job finished at 02/01/2027 08:09:43 done in 9m 40s
+[  M2  ] Job finished at 02/01/2027 08:19:35 done in 8m 34s
+[  M1  ] Job finished at 02/01/2027 08:31:11 done in 9m 10s
+[  DEP  ] Job finished at 02/01/2027 08:38:29 done in 5m 28s
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 02/01/2027 08:44:43 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 02/01/2027 08:45:03 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 02/01/2027 08:45:47 done in 15s
+        [  REX -> ORA  ] Job (rex) finished at 02/01/2027 08:46:24 done in 12s
+        [  REX -> MOV  ] Job (rex) finished at 02/01/2027 08:47:31 done in 21s
+        [  REX -> DEP  ] Job (rex) finished at 02/01/2027 08:47:55 done in 5s
+            ... 4 min 9 s para REX
+            ... 3 min 52 s para crear xmls
+            ... 08:53:21 inicio git
+            ... 08:56:12 fin git
+[  MDB  ] Job finished at 02/01/2027 10:55:37 done in 2s
+[  VAR2  ] Job finished at 02/01/2027 11:08:58 done in 3m 55s
+[  VAR1  ---> Error] no shows in indexpage! ( 70 años )
+[  VAR1  ] Job finished at 02/01/2027 11:16:32 done in 6m 30s
+[  O2  ] Job finished at 02/01/2027 11:42:18 done in 4m 16s
+[  O1  ] Job finished at 02/01/2027 11:52:50 done in 3m 48s
+[  M3  ] Job finished at 02/01/2027 12:07:43 done in 7m 41s
+[  M2  ] Job finished at 02/01/2027 12:19:31 done in 8m 30s
+[  M1  ] Job finished at 02/01/2027 12:30:05 done in 8m 3s
+[  DEP  ] Job finished at 02/01/2027 12:38:21 done in 5m 19s
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 02/01/2027 12:44:42 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 02/01/2027 12:45:02 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 02/01/2027 12:45:47 done in 16s
+        [  REX -> ORA  ] Job (rex) finished at 02/01/2027 12:46:24 done in 12s
+        [  REX -> MOV  ] Job (rex) finished at 02/01/2027 12:47:27 done in 21s
+        [  REX -> DEP  ] Job (rex) finished at 02/01/2027 12:47:51 done in 5s
+            ... 4 min 6 s para REX
+            ... 3 min 56 s para crear xmls
+            ... 12:53:18 inicio git
+            ... 12:56:02 fin git
+    [  TIVI  ]  Job finished at 02/01/2027 15:33
+    [  NBA  ] NBA TV · Job finished at 02/01/2027 15:40
+    [  CLI  ] Náutica TV · Job finished at 02/01/2027 15:40
+    [  CLI  ] Dhípica · Job finished at 02/01/2027 15:40
+    [  CLI  ] Fight Time · Job finished at 02/01/2027 15:40
+    [  ZAP  ] tlnovelas · Job finished at 02/01/2027 15:41
+    [  ZAP  ] DePelícula · Job finished at 02/01/2027 15:41
+    [  ZAP  ---> Error] DejateTV no existe o no tiene información (02/01/2027 15:41)
+    [  ZAP  ] PTV Granada · Job finished at 02/01/2027 15:41
+    [  ZAP  ] PTV Sevilla · Job finished at 02/01/2027 15:41
+    [  ZAP  ---> Error] PTV Almeria no existe o no tiene información (02/01/2027 15:41)
+    [  ZAP  ] PTV Córdoba · Job finished at 02/01/2027 15:41
+    [  ZAP  ] PTV Linares · Job finished at 02/01/2027 15:41
+    [  ZAP  ] PTV Málaga · Job finished at 02/01/2027 15:41
+    [  ZAP  ---> Error] PTV Baños de la Encina no existe o no tiene información (02/01/2027 15:41)
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+    [  DAZNCOM  ] Job finished at 02/01/2027 15:41
+[  M3  ] Job finished at 02/01/2027 16:08:53 done in 8m 51s
+[  M2  ---> Error] error downloading page : TimeOut (20 sec) ( France 24 (en Francais )
+[  M2  ---> Error] retry 1 of 2 times ( France 24 (en Francais )
+[  M2  ] Job finished at 02/01/2027 16:20:50 done in 9m 48s
+[  M1  ] Job finished at 02/01/2027 16:30:15 done in 8m 14s
+[  DEP  ] Job finished at 02/01/2027 16:38:49 done in 5m 48s
+       <--- REX --->
+        [  REX -> ZZZ  ] Job (rex) finished at 02/01/2027 16:44:43 done in 11s
+        [  REX -> MAN  ] Job (rex) finished at 02/01/2027 16:45:03 done in 5s
+        [  REX -> VAR  ] Job (rex) finished at 02/01/2027 16:45:47 done in 15s
+        [  REX -> ORA  ] Job (rex) finished at 02/01/2027 16:46:25 done in 12s
+        [  REX -> MOV  ] Job (rex) finished at 02/01/2027 16:47:29 done in 22s
+        [  REX -> DEP  ] Job (rex) finished at 02/01/2027 16:47:53 done in 5s
+            ... 4 min 8 s para REX
+            ... 3 min 54 s para crear xmls
+            ... 16:53:20 inicio git
